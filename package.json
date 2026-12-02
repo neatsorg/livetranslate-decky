@@ -1,6 +1,10 @@
 {
   "name": "livetranslate-decky",
   "version": "0.1.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neatsorg/livetranslate-decky.git"
+  },
   "description": "Decky control panel for PlayTranslate.",
   "type": "module",
   "scripts": {
